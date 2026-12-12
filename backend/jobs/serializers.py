@@ -4,6 +4,17 @@ from rest_framework import serializers
 from .models import Job, JobReport, SavedJob, Skill
 
 
+class SkillNamesField(serializers.ListField):
+    """Handles ManyToMany Skill relations cleanly as a list of skill name strings."""
+
+    child = serializers.CharField(max_length=80)
+
+    def to_representation(self, data):
+        if hasattr(data, 'all'):
+            return [skill.name for skill in data.all()]
+        return super().to_representation(data)
+
+
 class SkillSerializer(serializers.ModelSerializer):
     class Meta:
         model = Skill

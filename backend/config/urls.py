@@ -23,6 +23,7 @@ urlpatterns = [
     path('api/companies/', include('companies.urls')),
     path('api/jobs/', include('jobs.urls')),
     path('api/job-seekers/', include('job_seekers.urls')),
+    path('api/recruiters/', include('recruiters.urls')),
 ]
 
 if settings.DEBUG:
