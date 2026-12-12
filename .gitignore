@@ -1,0 +1,32 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+*.log
+db.sqlite3
+backend/media/
+backend/private_storage/
+backend/staticfiles/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# Node & React
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
