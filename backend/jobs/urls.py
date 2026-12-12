@@ -17,3 +17,5 @@ urlpatterns = [
     path('<int:pk>/save/', SaveJobView.as_view(), name='job-save'),
     path('<int:pk>/report/', ReportJobView.as_view(), name='job-report'),
 ]
+
+
