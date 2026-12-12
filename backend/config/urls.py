@@ -25,6 +25,8 @@ urlpatterns = [
     path('api/jobs/', include('jobs.urls')),
     path('api/job-seekers/', include('job_seekers.urls')),
     path('api/recruiters/', include('recruiters.urls')),
+    path('api/notifications/', include('notifications.urls')),
+    path('api/resume-analyzer/', include('resume_analyzer.urls')),
 ]
 
 if settings.DEBUG:
